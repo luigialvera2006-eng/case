@@ -6,11 +6,21 @@
 <title>Come arrivare a casa – Lista dei Bari 1203, Venezia</title>
 <meta name="claude:search" content="Interactive 3D model of Venice that shows a guest the way to a holiday apartment, step by step, from Santa Lucia station, Piazzale Roma or Marco Polo airport, on foot or by water bus. The guest picks where they arrive, then walks the route with numbered directions, next water bus times, a text list of all steps and a Google Maps link. Available in 16 languages, with day and night views. Also called arrival guide, wayfinding map or directions to the house.">
 <style>
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(font/bricolage-latin-ext-0.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(font/bricolage-latin-1.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url(font/bricolage-latin-ext-0.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 700; font-stretch: 100%; font-display: swap; src: url(font/bricolage-latin-1.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url(font/instrument-latin-ext-2.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 400; font-stretch: 100%; font-display: swap; src: url(font/instrument-latin-3.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(font/instrument-latin-ext-2.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 500; font-stretch: 100%; font-display: swap; src: url(font/instrument-latin-3.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url(font/instrument-latin-ext-2.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Instrument Sans'; font-style: normal; font-weight: 600; font-stretch: 100%; font-display: swap; src: url(font/instrument-latin-3.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 :root{--bg:#dfe9ea;--ink:#14323b;--panel:rgba(255,255,255,.94);--line:#c3d1d3;--accent:#e39a07;--onacc:#1b1200;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1c21;--ink:#e3eeee;--panel:rgba(18,34,40,.94);--line:#2b434b}}
 :root[data-theme="dark"]{--bg:#0f1c21;--ink:#e3eeee;--panel:rgba(18,34,40,.94);--line:#2b434b}
 html,body{height:100%;margin:0}
-body{background:var(--bg);color:var(--ink);font:15px/1.45 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font:15px/1.45 "Instrument Sans","Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;background:#cfdbe0}
 #top{position:fixed;left:12px;right:12px;top:calc(10px + env(safe-area-inset-top,0px));display:flex;justify-content:space-between;gap:8px;align-items:flex-start;pointer-events:none}
 h1{margin:0;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:4px 10px}
@@ -66,6 +76,42 @@ html:lang(zh) h1,html:lang(ja) h1,html:lang(ko) h1,html:lang(ar) body,html:lang(
 body.txt #c,body.txt .lab,body.txt #sky,body.txt #lang{display:none!important}
 body.txt #ui{top:calc(58px + env(safe-area-inset-top,0px));max-width:640px;margin:0 auto}
 body.txt #card{max-height:none;flex:1;min-height:0}
+h1,h2,.b,.lab,.st-o{font-family:"Bricolage Grotesque","Instrument Sans","Avenir Next","Segoe UI",system-ui,sans-serif}
+:root{--sh:0 6px 22px rgba(12,38,46,.16),0 1px 3px rgba(12,38,46,.1)}
+h1{font-size:15px;line-height:1.25;border-radius:14px;padding:7px 12px;box-shadow:var(--sh);border-color:transparent;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.b{min-height:40px;padding:7px 14px;box-shadow:var(--sh);border-color:transparent;transition:transform .1s,background .15s}
+.b:active{transform:scale(.96)}
+.b{white-space:nowrap}#card a.b,#card .row .b{white-space:normal}
+#modes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:4px 2px 8px;margin:-4px -2px -8px}#modes::-webkit-scrollbar{display:none}#modes{gap:5px}#modes .b{padding:7px 10px;flex:none;font-size:13.5px}
+h1{min-width:0}
+.b[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:transparent}
+.b:disabled{box-shadow:none}
+.go{box-shadow:0 6px 18px rgba(227,154,7,.42)}
+#ui{gap:9px}
+#card{border-radius:20px;padding:14px 16px;box-shadow:var(--sh);border-color:transparent;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+#card h2{font-size:17px;margin:0 0 6px;letter-spacing:-.01em}
+#card p{margin:0 0 6px}
+#card .stp{font-size:16.5px;line-height:1.42}
+#card .hd{display:flex;align-items:center;gap:10px;margin:0 0 8px}
+#card .hd b{font:700 13px "Bricolage Grotesque",system-ui,sans-serif;background:var(--accent);color:var(--onacc);border-radius:999px;padding:3px 10px;white-space:nowrap}
+#card .pg{flex:1;height:6px;border-radius:9px;background:var(--line);overflow:hidden}
+#card .pg i{display:block;height:100%;border-radius:9px;background:var(--accent);transition:width .35s ease}
+#card .b{box-shadow:none;border:1.5px solid var(--line)}#card .b.go{border-color:transparent}
+#card .b[aria-pressed="true"]{border-color:transparent}
+.lab{font-size:12.5px;padding:4px 10px;border-radius:999px;border-color:transparent;box-shadow:0 3px 10px rgba(12,38,46,.22)}
+.lab.casa{font-size:14px;padding:5px 12px;box-shadow:0 4px 14px rgba(227,154,7,.5)}
+.lg{box-shadow:0 -12px 40px rgba(0,0,0,.28)}
+.st-o{display:flex;align-items:center;justify-content:space-between;box-shadow:var(--sh);border-color:transparent;transition:transform .1s}
+.st-o:active{transform:scale(.98)}
+.st-o::after{content:"›";font-size:26px;line-height:1;opacity:.45}
+html[dir="rtl"] .st-o::after{content:"‹"}
+#ld{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:linear-gradient(180deg,#2f6f7a,#14323b);color:#f3efe6;text-align:center;padding:24px}
+#ld b{font:700 24px/1.2 "Bricolage Grotesque",system-ui,sans-serif}
+#ld span{font-size:14px;opacity:.8}
+#ld i{width:44px;height:44px;border-radius:50%;border:4px solid rgba(255,255,255,.22);border-top-color:#e39a07;animation:ldr .9s linear infinite}
+@keyframes ldr{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#ld i{animation:none}.b,.st-o{transition:none}}
+@media (max-width:420px){h1{font-size:13.5px}.b{font-size:13.5px;padding:6px 12px}}
 @keyframes lgu{from{transform:translateY(44px);opacity:0}}@keyframes lgf{from{opacity:0}}
 @media (prefers-reduced-motion:reduce){.lg,.lg-bd{animation:none}.lg-o{transition:none}}
 </style>
@@ -73,7 +119,8 @@ body.txt #card{max-height:none;flex:1;min-height:0}
 <body>
 <canvas id="c" aria-label="Modello 3D del percorso verso casa, Lista dei Bari 1203, Venezia"></canvas>
 <div id="top"><h1 id="title">Come arrivare a casa · Lista dei Bari 1203</h1><div class="row"><button class="b" id="sky"></button><button class="b" id="lang"></button></div></div>
-<div id="ui"><div class="row" id="modes"></div><div id="card">Sto costruendo Venezia…</div><div class="row" id="ctl"></div></div>
+<div id="ui"><div class="row" id="modes"></div><div id="card"></div><div class="row" id="ctl"></div></div>
+<div id="ld"><i></i><b>Venezia</b><span>Sto costruendo il percorso in 3D…<br>Building your 3D route…</span></div>
 <div id="stw" hidden><div class="lg-bd"></div><div class="lg" role="dialog" aria-modal="true" aria-labelledby="stt"><div class="lg-grip"></div><h2 id="stt"></h2><p class="lg-sub" id="sts"></p><div class="st-g" id="stg"></div></div></div>
 <div id="lgw" hidden><div class="lg-bd"></div><div class="lg" role="dialog" aria-modal="true" aria-labelledby="lgt"><div class="lg-grip"></div><div class="lg-top"><span class="lg-ic"></span><div><h2 id="lgt"></h2><p class="lg-sub" id="lgs"></p></div><button class="lg-x" id="lgx">×</button></div><div class="lg-g" id="lgg"></div><p class="lg-note" id="lgn"></p></div></div>
 <script src="three.min.js"></script>
@@ -170,6 +217,8 @@ function setMode(m){mode=m;listing=false;try{var h=hashOf(m);if(h&&location.hash
 function startUI(){var w=$("stw");if(w.hidden)return;$("stt").textContent=T("Da dove arrivi?","Where are you arriving from?");$("sts").textContent=T("Scegli da dove parti: puoi cambiarlo quando vuoi.","Choose where you start: you can change it at any time.");var g=$("stg");g.innerHTML="";
  [["av","✈️ Aeroporto","✈️ Airport"],["sl","🚆 Santa Lucia","🚆 Santa Lucia"],["pr","🚗 Piazzale Roma","🚗 Piazzale Roma"]].forEach(function(m){var b=document.createElement("button");b.type="button";b.className="st-o";b.textContent=T(m[1],m[2]);b.onclick=function(){w.hidden=true;setMode(m[0]);};g.appendChild(b);});
  var lb=document.createElement("button");lb.type="button";lb.className="b";lb.innerHTML=GLOBE;lb.appendChild(document.createTextNode(LG(lang)[1]));lb.onclick=openLang;g.appendChild(lb);}
+function stepHead(c,txt,f){var d=document.createElement("div");d.className="hd";var b=document.createElement("b");b.textContent=txt;var g=document.createElement("div");g.className="pg";var i=document.createElement("i");i.style.width=Math.round(f*100)+"%";g.appendChild(i);d.appendChild(b);d.appendChild(g);c.appendChild(d);}
+function narrow(r,s){var k=mode==="bt"||mode==="pb"||mode==="aw"?"st":"be";return s>=r.of(k)-1;}
 var canvas=$("c"),R=new THREE.WebGLRenderer({canvas:canvas,antialias:true,powerPreference:"high-performance"});
 var COARSE=matchMedia("(pointer:coarse)").matches,DPR=Math.min(window.devicePixelRatio||1,2);R.setPixelRatio(DPR);
 R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;
@@ -445,6 +494,8 @@ var h=V("casa"),cL=h.clone().sub(V("cp")).setY(0).normalize(),hs=new THREE.Vecto
  box(3.9,3.9,.1,0xece6da,0,1.95,.05,g);box(3.1,3.3,.1,0x1a1a1a,0,1.65,.1,g);box(.16,3.3,.16,gm,-1.55,1.65,.22,g);box(.16,3.3,.16,gm,1.55,1.65,.22,g);
  for(var j=-1.35;j<=1.36;j+=.3)box(.07,2.8,.07,gm,j,1.5,.22,g);[.4,1.6,2.9].forEach(function(y){box(3.2,.1,.1,gm,0,y,.22,g);});})();
 var pin=new THREE.Group(),pinM=new THREE.MeshLambertMaterial({color:lin(0xe39a07),emissive:lin(0x6a3d00)});(function(){var c=new THREE.Mesh(new THREE.ConeGeometry(1.5,3.6,24),pinM);c.rotation.x=Math.PI;c.position.y=1.8;pin.add(c);var s=new THREE.Mesh(new THREE.SphereGeometry(1.5,20,14),pinM);s.position.y=3.8;pin.add(s);})();pin.position.set(hc.x,20,hc.z);S.add(pin);
+var beam=new THREE.Mesh(new THREE.CylinderGeometry(1.5,1.5,46,24,1,true),new THREE.MeshBasicMaterial({color:lin(0xffb52e),transparent:true,opacity:.3,depthWrite:false,side:THREE.DoubleSide,fog:false}));beam.position.set(h.x,23,h.z);beam.renderOrder=29;S.add(beam);
+var halo=new THREE.Mesh(new THREE.RingGeometry(1.7,2.6,40).rotateX(-Math.PI/2),new THREE.MeshBasicMaterial({color:lin(0xffb52e),transparent:true,opacity:.85,depthTest:false,depthWrite:false}));halo.position.set(h.x,.35,h.z);halo.renderOrder=30;S.add(halo);
 var rpin=pin.clone();rpin.traverse(function(o){if(o.material)o.material=new THREE.MeshLambertMaterial({color:lin(0xc0392b),emissive:lin(0x4a0d08)});});var anfP=V("anf");rpin.scale.setScalar(.8);rpin.position.set(anfP.x,14,anfP.z);S.add(rpin);
 
 // sottoportico lungo dopo il ponte sul Rio Marin, con apertura a sinistra sul campo
@@ -654,17 +705,17 @@ function firstLang(){var s=null;try{s=localStorage.getItem("venezia-lang")}catch
 function overview(){step=-1;playing=false;var r=routes[mode],b=new THREE.Box3().setFromPoints(r.pts);b.getCenter(tgt);var z=b.getSize(new THREE.Vector3());
  dist=Math.max(170,Math.max(z.x/Math.max(.55,innerWidth/innerHeight),z.z*1.4)*1.15);th=.1;ph=.7;tgt.z+=dist*.16;if(isAir()){dist*=1.12;ph=.45;tgt.z+=dist*.04;}ui();}
 function go(i){var r=routes[mode],st=STEPS[mode];step=Math.max(0,Math.min(st.length-1,i));s0=r.of(st[step][0]);s1=r.of(st[step][1]);prog=s0;wait=0;
- var d=r.at(Math.min(r.len,s0+14)).sub(r.at(Math.max(0,s0-4)));goal=Math.atan2(-d.x,-d.z);th=goal;ph=.82;dist=ride(i)?(mode==="aw"||mode==="av"?170:230):75;ui();}
+ var d=r.at(Math.min(r.len,s0+14)).sub(r.at(Math.max(0,s0-4)));goal=Math.atan2(-d.x,-d.z);th=goal;var nar=!ride(i)&&narrow(r,s0),fin=step===st.length-1;ph=fin?.42:nar?.55:.82;dist=ride(i)?(mode==="aw"||mode==="av"?170:230):fin?95:nar?66:75;ui();}
 function ride(i){return isAir()&&i===1;}
 function btn(box_,txt,fn,cls,on,dis){var b=document.createElement("button");b.className="b "+(cls||"");b.textContent=txt;b.onclick=fn;if(on!=null)b.setAttribute("aria-pressed",on);b.disabled=!!dis;$(box_).appendChild(b);}
 var SUBS={air:[["av","⛴️ Vaporetto","⛴️ Water bus"],["ab","🚌 Bus","🚌 Bus"],["at","🚕 Taxi","🚕 Taxi"],["aw","🚤 Taxi acqueo","🚤 Water taxi"]],sl:[["sl","🚶 A piedi","🚶 On foot"],["bt","⛴️ Vaporetto","⛴️ Water bus"]],pr:[["pr","🚶 A piedi","🚶 On foot"],["pb","⛴️ Vaporetto","⛴️ Water bus"]]};
 function groupOf(m){for(var k in SUBS)if(SUBS[k].some(function(o){return o[0]===m;}))return k;return m;}
-function ui(){startUI();$("title").textContent=T("Come arrivare a casa · Lista dei Bari 1203","How to reach the apartment · Lista dei Bari 1203");var lb_=$("lang"),cl_=LG(lang);lb_.innerHTML=GLOBE+'<span class="lc"></span>'+CHEV;lb_.querySelector(".lc").textContent=lang.toUpperCase();lb_.setAttribute("aria-label",T("Lingua","Language")+": "+cl_[1]);canvas.setAttribute("aria-label",T("Modello 3D del percorso verso Lista dei Bari a Venezia","3D model of the route to Lista dei Bari in Venice"));$("sky").textContent=night?T("Giorno","Day"):T("Notte","Night");
+function ui(){var ld_=$("ld");if(ld_)ld_.parentNode.removeChild(ld_);startUI();$("title").textContent=T("Come arrivare a casa · Lista dei Bari 1203","How to reach the apartment · Lista dei Bari 1203");var lb_=$("lang"),cl_=LG(lang);lb_.innerHTML=GLOBE+'<span class="lc"></span>'+CHEV;lb_.querySelector(".lc").textContent=lang.toUpperCase();lb_.setAttribute("aria-label",T("Lingua","Language")+": "+cl_[1]);canvas.setAttribute("aria-label",T("Modello 3D del percorso verso Lista dei Bari a Venezia","3D model of the route to Lista dei Bari in Venice"));$("sky").textContent=night?"☀️ "+T("Giorno","Day"):"🌙 "+T("Notte","Night");
  $("modes").innerHTML="";var grp=groupOf(mode);[["air","✈️ Aeroporto","✈️ Airport","av"],["sl","🚆 Santa Lucia","🚆 Santa Lucia","sl"],["pr","🚗 Piazzale Roma","🚗 Piazzale Roma","pr"]].forEach(function(m){btn("modes",T(m[1],m[2]),function(){setMode(m[3]);},"",grp===m[0]);});
  var st=STEPS[mode],c=$("card");c.innerHTML="";function el(t,x,k){var e=document.createElement(t);e.textContent=x;if(k)e.className=k;c.appendChild(e);}
  if(step<0){el("h2",T("Percorso completo","Full route"));var m=Math.round(routes[mode].len/10)*10;el("p",F("Circa {t} minuti a piedi.","About {t} minutes on foot.",{t:Math.max(1,Math.round(routes[mode].len/55))}),"big");if(BRIDGES[mode])el("p",F("Valigie pesanti? Prendi il vaporetto: a piedi ci sono {n} ponti con gradini.","Heavy luggage? Take the water bus: on foot there are {n} bridges with steps.",{n:BRIDGES[mode]}),"tip");el("p",F("Circa {m} metri. Premi «Cammina» per vederlo passo per passo.","About {m} metres. Press “Walk” to see it step by step.",{m:m}));
   el("p",T("Posizioni approssimate; i palazzi sono illustrativi.","Positions are approximate; buildings are illustrative."),"note");}
- else{el("h2",F("Passo {a} / {b}","Step {a} / {b}",{a:step+1,b:st.length}));el("p",T(st[step][2],st[step][3]));stepExtras(c,st[step],step===st.length-1);}
+ else{stepHead(c,F("Passo {a} / {b}","Step {a} / {b}",{a:step+1,b:st.length}),(step+1)/st.length);el("p",T(st[step][2],st[step][3]),"stp");stepExtras(c,st[step],step===st.length-1);}
  if(isAir()){if(step<0){c.innerHTML="";
    el("h2",T("Dall’aeroporto a casa","From the airport to the apartment"));AIRINFO[mode].forEach(function(t){el("p",T(t[0],t[1]));});el("p",T("Prezzi controllati online il 5 dicembre 2026: possono cambiare. Mappa dell’aeroporto e della laguna semplificata.","Prices checked online on 5 December 2026: they may change. Airport and lagoon are simplified."),"note");}}
  if(isBoat()&&step<0){var pb=mode==="pb";c.innerHTML="";el("h2",pb?T("Prossimi vaporetti da Piazzale Roma","Next water buses from Piazzale Roma"):T("Prossimi vaporetti da Santa Lucia","Next water buses from Santa Lucia"));
@@ -674,9 +725,9 @@ function ui(){startUI();$("title").textContent=T("Come arrivare a casa · Lista 
  var opts=SUBS[grp];if(opts&&step<0){var sub=document.createElement("div");sub.className="row";sub.id="sub";sub.style.marginBottom="8px";c.insertBefore(sub,c.firstChild);opts.forEach(function(m){btn("sub",T(m[1],m[2]),function(){mode=m[0];overview();},"",mode===m[0]);});c.scrollTop=0;}
  c.classList.remove("tall");if(step<0)extras(c);
  $("ctl").innerHTML="";
- btn("ctl",playing?T("Pausa","Pause"):T("▶ Cammina","▶ Walk"),function(){playing=!playing;if(playing&&(step<0||step===st.length-1))go(0);else ui();},"go");
+ btn("ctl",playing?T("Pausa","Pause"):T("▶ Cammina","▶ Walk"),function(){playing=!playing;if(playing&&(step<0||step===st.length-1))go(0);else ui();},step<0||playing?"go":"");
  btn("ctl",T("Indietro","Back"),function(){playing=false;go(step-1);},"",null,step<=0);
- btn("ctl",T("Avanti","Next"),function(){playing=false;go(step+1);},"",null,step===st.length-1);
+ btn("ctl",T("Avanti","Next"),function(){playing=false;go(step+1);},step>=0&&!playing&&step<st.length-1?"go":"",null,step===st.length-1);
  btn("ctl",T("Dall’alto","Overview"),overview);}
 var GLOBE='<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h18.4M12 2.8c2.5 2.6 3.8 5.7 3.8 9.2s-1.3 6.6-3.8 9.2M12 2.8C9.5 5.4 8.2 8.5 8.2 12s1.3 6.6 3.8 9.2"/></svg>',CHEV='<svg class="lv" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5 6 8.5 10 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>',TICK='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 6.3 5 8.8 9.6 3.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function dn(code){try{return new Intl.DisplayNames([lang],{type:"language"}).of(code)}catch(e){return LG(code)[2]}}
@@ -720,7 +771,7 @@ function frame(now){var dt=Math.min(.05,(now-last)/1000||0);last=now;var ts=(now
  waterMat.uniforms.t.value=ts;RMATS.forEach(function(m){m.uniforms.t.value=ts;});
  BOATS.forEach(function(b){sail(b,now||0);b.g.visible=((b.m==="pb")===(mode==="pb"));});
  GONS.forEach(function(q){var L=q.path.L,u=(ts*1.3+q.ph*2*L)%(2*L),s=u<L?u:2*L-u,p=along(q.path,s);q.g.position.set(p.x,0,p.z);q.g.rotation.y=Math.atan2(p.dx,p.dz)+(u<L?0:Math.PI);if(q.g.oar)q.g.oar.rotation.x=.5+Math.sin(ts*1.6)*.25;});
- pin.position.y=20+Math.sin(ts*2)*.5;pin.rotation.y=ts*.8;rpin.position.y=14+Math.sin(ts*2+1)*.4;rpin.rotation.y=-ts*.8;
+ beam.material.opacity=.24+.08*Math.sin(ts*2.4);halo.scale.setScalar(1+.14*Math.sin(ts*2.4));pin.position.y=20+Math.sin(ts*2)*.5;pin.rotation.y=ts*.8;rpin.position.y=14+Math.sin(ts*2+1)*.4;rpin.rotation.y=-ts*.8;
  R.render(S,cam);
  BOATS.forEach(function(b){v.copy(b.g.position);v.y=8;v.project(cam);b.e.style.display=(isBoat()&&b.g.visible&&v.z<1)?"":"none";b.e.style.left=(v.x+1)/2*innerWidth+"px";b.e.style.top=(1-v.y)/2*innerHeight+"px";});
  LABS.forEach(function(L){var p=V(L[0]);v.set(p.x,L[3],p.z).project(cam);var show=v.z<1&&!(isAir()&&dist>2200&&L[0]!=="casa"&&L[0]!=="pr"&&!AL[L[0]])&&!(AL[L[0]]&&(!isAir()||(AL[L[0]]!==1&&AL[L[0]]!==mode)))&&!(((L[0]==="pr"||L[0]==="cal")&&mode!=="pr"&&mode!=="ab"&&mode!=="at")||(/^f[EBD]$/.test(L[0])&&mode!=="bt")||(/^p[CDF]$/.test(L[0])&&mode!=="pb")||(/^r[AB]$/.test(L[0])&&!isBoat())||((L[0]==="bk"||L[0]==="sp"||L[0]==="cmp")&&step<0));
@@ -734,7 +785,7 @@ requestAnimationFrame(frame);
 window.__l=function(c){setLang(c)};window.__open=openLang;window.__go=go;window.__next=function(t){return nextBoats(mm(t)+5,4).map(function(d){return[hm(d.t),d.l,d.p,hm(d.a)].join(" ");});};window.__bt=function(){mode="bt";overview();};
 }catch(err){fallback(err);}
 // ---------- riserva: se il 3D non parte, il percorso resta leggibile in testo ----------
-function fallback(err){var c=document.getElementById("card"),old="Il modello 3D non si è caricato / The 3D model did not load ("+(err&&err.message)+").";if(!c)return;
+function fallback(err){var ld_=document.getElementById("ld");if(ld_)ld_.parentNode.removeChild(ld_);var c=document.getElementById("card"),old="Il modello 3D non si è caricato / The 3D model did not load ("+(err&&err.message)+").";if(!c)return;
  try{FB.useLang(FB.firstLang());var T=FB.T,m=FB.HASH[String(location.hash||"").replace("#","")]||"sl";document.body.className="txt";
   var NAMES=[["sl","🚆 Santa Lucia","🚆 Santa Lucia","🚶 A piedi","🚶 On foot"],["bt","🚆 Santa Lucia","🚆 Santa Lucia","⛴️ Vaporetto","⛴️ Water bus"],["pr","🚗 Piazzale Roma","🚗 Piazzale Roma","🚶 A piedi","🚶 On foot"],["pb","🚗 Piazzale Roma","🚗 Piazzale Roma","⛴️ Vaporetto","⛴️ Water bus"],
    ["av","✈️ Aeroporto","✈️ Airport","⛴️ Vaporetto","⛴️ Water bus"],["ab","✈️ Aeroporto","✈️ Airport","🚌 Bus","🚌 Bus"],["at","✈️ Aeroporto","✈️ Airport","🚕 Taxi","🚕 Taxi"],["aw","✈️ Aeroporto","✈️ Airport","🚤 Taxi acqueo","🚤 Water taxi"]];
