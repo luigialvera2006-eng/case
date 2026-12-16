@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<meta name="theme-color" content="#edf2f0" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0b1513" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0b1513">
+<meta name="color-scheme" content="dark">
 <title>Case Venezia</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -599,9 +599,6 @@ main,.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 button,nav,.chips,.brand{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 @media (max-width:979px){.toast{bottom:calc(92px + env(safe-area-inset-bottom))}}
 /* barra di stato trasparente con scritte bianche: col tema chiaro ci vuole una fascia scura dietro */
-@media (prefers-color-scheme: light){
-  body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top);background:#0f2f2b;z-index:4}
-}
 /* ---- schermata di blocco ---- */
 #blocco{position:fixed;inset:0;z-index:40;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;
   padding:calc(24px + env(safe-area-inset-top)) calc(24px + env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) calc(24px + env(safe-area-inset-left));
