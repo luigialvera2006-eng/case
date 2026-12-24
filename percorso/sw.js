@@ -1,7 +1,7 @@
 /* Percorso 3D fino a casa: copia salvata sul telefono, così la pagina si apre anche senza rete.
    - pagina: prima la rete (per ricevere gli aggiornamenti), senza rete la copia salvata.
    - libreria 3D: prima la copia salvata. */
-const CACHE = 'percorso-3d-v4';
+const CACHE = 'percorso-3d-v5';
 const FILE = ['./', 'index.html', 'three.min.js', 'font/bricolage-latin-1.woff2', 'font/bricolage-latin-ext-0.woff2', 'font/instrument-latin-3.woff2', 'font/instrument-latin-ext-2.woff2'];
 
 self.addEventListener('install', e => {
